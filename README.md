@@ -23,15 +23,18 @@ Também participei do **Programa Zetta Lab**, com desenvolvimento de software em
 
 | Projeto | Escopo e conhecimentos aplicados |
 | --- | --- |
+| **[Museu Aberto — Galeria digital de arte](https://github.com/kaue-oliveira/museu-aberto)** | Aplicação full-stack com Java 17/Spring Boot 3 e Angular 17. Integra Met Museum API e Wikipedia com cache Caffeine, persistência JPA/H2 e coleções por sessão. |
+| **[KnowledgeMap — Exploração por grafos](https://github.com/kaue-oliveira/knowledgeMap)** | Plataforma interativa para visualização de relações de conhecimento com frontend Angular + D3.js, API REST em Spring Boot e ambiente orquestrado com Docker Compose. |
 | **[TaskFlow — Gerenciamento de tarefas](https://github.com/kaue-oliveira/todo-list-zetta)** | Aplicação com backend Java/Spring Boot e frontend React/TypeScript. API com autenticação JWT, persistência MySQL/JPA, operações vinculadas ao usuário, separação entre controllers, services e repositories e testes unitários com Mockito. |
-| **[Forum Hub — API de fórum](https://github.com/kaue-oliveira/forum-hub)** | Projeto de formação backend com Java e Spring Boot: gerenciamento de tópicos, paginação, validação de entrada, persistência com JPA/MySQL, autenticação com Spring Security/JWT e documentação OpenAPI. |
+| **[Forum Hub — API de fórum](https://github.com/kaue-oliveira/forum-hub)** | API REST em Java 17 e Spring Boot 3: gerenciamento de tópicos com validação de duplicidade (`409`), exclusão lógica, paginação, persistência JPA/MySQL, autenticação stateless com Spring Security/JWT e documentação Swagger/OpenAPI. |
 | **[Sistema distribuído para cafeicultura](https://github.com/kaue-oliveira/trabalho-sd)** | Projeto acadêmico desenvolvido em equipe para integrar dados climáticos, preços e informações agronômicas. Explora microserviços, comunicação REST, API Gateway, Docker, modelagem de ameaças e integração com LLM local. |
+| **[Contenção de propagação em redes](https://github.com/kaue-oliveira/gcc118-contencao-propagacao)** | Estudo de Programação Matemática em Python sobre remoção ótima de vértices em grafos direcionados (Wiki-Vote), comparando modelagem exata (PLI), heurísticas e métricas de centralidade. |
 
 Os repositórios apresentam projetos de formação e experimentação. Cada um tem seu próprio escopo; o projeto de cafeicultura é uma contribuição coletiva, com autoria identificada no repositório.
 
 ## Pesquisa em algoritmos e otimização
 
-Meu **TCC, em andamento**, investiga o **Wildfire Suppression Problem (WSP)**: um problema de alocação de recursos ao longo do tempo para reduzir a propagação de incêndios em uma paisagem representada por um grafo direcionado.
+Meu **TCC** ([wildfire-instance-space](https://github.com/kaue-oliveira/wildfire-instance-space)) investiga o **Wildfire Suppression Problem (WSP)**: um problema de alocação de recursos ao longo do tempo para reduzir a propagação de incêndios em uma paisagem representada por um grafo direcionado.
 
 O trabalho combina:
 
